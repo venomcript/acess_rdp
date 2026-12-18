@@ -1,13 +1,32 @@
 {
-  "ip_relay": "179.0.178.235",
-  "ip_relay2": "179.0.178.235",
+  "ip_relay": "24.152.37.12",
+  "ip_relay2": "148.224.63.202",
   "ip_relay3": "179.0.178.235",
   "ip_relay4": "179.0.178.235",
   "ip_relay5": "179.0.178.235",
-  "colaborador": "Kevin Mitnick",
+  "servidores": [
+    {
+      "ip": "24.152.37.12",
+      "porta": 8086
+    },
+    {
+      "ip": "148.224.63.202",
+      "porta": 8086
+    },
+    {
+      "ip": "179.0.178.235",
+      "porta": 8086
+    },
+    {
+      "ip": "179.0.178.235",
+      "porta": 8086
+    },
+    {
+      "ip": "179.0.178.235",
+      "porta": 8086
+    }
+  ],
   "porta_app": 8086,
-  "porta_signal": 8084,
-  "porta_stream": 8085,
   "frame_interval_ms": 200,
   "enforce_fips": true
 }
